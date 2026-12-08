@@ -1,7 +1,10 @@
+// piece.h - Cotes de la chambre partagee VR-09 (en metres)
+#pragma once
+
 namespace piece {
 
-constexpr float LONGUEUR  = 7.00f;
-constexpr float LARGEUR   = 4.00f;
+constexpr float LONGUEUR  = 7.00f;   // murs nord et sud
+constexpr float LARGEUR   = 4.00f;   // murs est et ouest
 constexpr float HAUTEUR   = 2.90f;
 constexpr float IPD       = 0.06f;   // ecart entre les deux yeux
 constexpr float TOLERANCE = 0.02f;   // exigence du sujet : 2 cm

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="Arial, sans-serif" font-size="16">
+  <rect width="820" height="560" fill="#ffffff"/>
+  <text x="410" y="28" text-anchor="middle" font-size="20" font-weight="bold">Plan coté : chambre partagée VR-09 (vue du dessus, échelle 1 m = 90 px)</text>
+  <!-- pièce : 7 m x 4 m -->
+  <rect x="90" y="80" width="630" height="360" fill="#f4f4f4" stroke="#222" stroke-width="4"/>
+  <!-- orientation -->
+  <text x="405" y="68" text-anchor="middle" font-weight="bold">MUR NORD</text>
+  <text x="405" y="468" text-anchor="middle" font-weight="bold">MUR SUD</text>
+  <text x="76" y="260" text-anchor="middle" font-weight="bold" transform="rotate(-90 76 260)">MUR OUEST</text>
+  <text x="738" y="260" text-anchor="middle" font-weight="bold" transform="rotate(90 738 260)">MUR EST</text>
+  <!-- cote longueur -->
+  <line x1="90" y1="500" x2="720" y2="500" stroke="#c00" stroke-width="2"/>
+  <line x1="90" y1="490" x2="90" y2="510" stroke="#c00" stroke-width="2"/>
+  <line x1="720" y1="490" x2="720" y2="510" stroke="#c00" stroke-width="2"/>
+  <text x="405" y="528" text-anchor="middle" fill="#c00" font-weight="bold">Longueur : 7,00 m</text>
+  <!-- cote largeur -->
+  <line x1="780" y1="80" x2="780" y2="440" stroke="#c00" stroke-width="2"/>
+  <line x1="770" y1="80" x2="790" y2="80" stroke="#c00" stroke-width="2"/>
+  <line x1="770" y1="440" x2="790" y2="440" stroke="#c00" stroke-width="2"/>
+  <text x="800" y="260" text-anchor="middle" fill="#c00" font-weight="bold" transform="rotate(90 800 260)">Largeur : 4,00 m</text>
+  <!-- centre -->
+  <text x="405" y="250" text-anchor="middle">Surface au sol : 28,00 m²</text>
+  <text x="405" y="276" text-anchor="middle">Hauteur sous plafond : 2,90 m</text>
+  <!-- repère -->
+  <circle cx="90" cy="440" r="6" fill="#06c"/>
+  <text x="104" y="430" fill="#06c">origine (0, 0, 0)</text>
+  <text x="104" y="404" fill="#06c">x : vers l'est, z : vers le nord, y : vers le haut</text>
+  <text x="14" y="548" font-size="13" fill="#555">Schéma dessiné à partir des cotes mesurées. Les portes, fenêtres et meubles ne sont pas encore cotés.</text>
+</svg>
